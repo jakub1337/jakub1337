@@ -21,7 +21,7 @@
       --twitter: #6baeff;
       --tiktok: #ff406c;
       --youtube: #ff3030;
-      --podcast: #a855f7;
+      --podcast: #a970ff;
     }
 
     * {
@@ -325,32 +325,38 @@
 
     .letterboxd {
       --accent: var(--letterboxd);
-      right: 1%;
-      top: 30%;
+      right: 10%;
+      top: 15%;
     }
 
     .twitter {
       --accent: var(--twitter);
-      right: 16%;
-      bottom: 1%;
+      right: 10%;
+      bottom: 15%;
     }
 
     .tiktok {
       --accent: var(--tiktok);
-      left: 16%;
+      left: 50%;
       bottom: 1%;
+      transform: translateX(-50%);
+    }
+
+    .tiktok:hover,
+    .tiktok:focus-visible {
+      transform: translateX(-50%) scale(1.1);
     }
 
     .youtube {
       --accent: var(--youtube);
-      left: 1%;
-      top: 30%;
+      left: 10%;
+      bottom: 15%;
     }
 
     .podcast {
       --accent: var(--podcast);
-      right: 1%;
-      top: 1%;
+      left: 10%;
+      top: 15%;
     }
 
     .orbit-line {
@@ -598,7 +604,9 @@
       .link:hover,
       .link:focus-visible,
       .instagram:hover,
-      .instagram:focus-visible {
+      .instagram:focus-visible,
+      .tiktok:hover,
+      .tiktok:focus-visible {
         transform: scale(1.025);
       }
 
@@ -689,7 +697,7 @@
             href="https://www.instagram.com/jakubsfantasy/"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Jakub Rucinski on Instagram"
+            aria-label="Jakub K. Rucinski on Instagram"
           >
             <span>Instagram</span>
           </a>
@@ -699,7 +707,7 @@
             href="https://letterboxd.com/jakubrucinski/"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Jakub Rucinski on Letterboxd"
+            aria-label="Jakub K. Rucinski on Letterboxd"
           >
             <span>Letterboxd</span>
           </a>
@@ -709,7 +717,7 @@
             href="https://twitter.com/r_rucinski"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Jakub Rucinski on Twitter"
+            aria-label="Jakub K. Rucinski on Twitter"
           >
             <span>Twitter</span>
           </a>
@@ -719,7 +727,7 @@
             href="https://www.tiktok.com/@jakubsfantasy"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Jakub Rucinski on TikTok"
+            aria-label="Jakub K. Rucinski on TikTok"
           >
             <span>TikTok</span>
           </a>
@@ -729,7 +737,7 @@
             href="https://www.youtube.com/@JakubRucinski"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Jakub Rucinski on YouTube"
+            aria-label="Jakub K. Rucinski on YouTube"
           >
             <span>YouTube</span>
           </a>
@@ -739,7 +747,7 @@
             href="https://www.youtube.com/@scorpionmovement"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Scorpion Movement on YouTube"
+            aria-label="Scorpion Movement Podcast on YouTube"
           >
             <span>PODCAST</span>
           </a>
