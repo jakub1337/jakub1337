@@ -21,6 +21,7 @@
       --twitter: #6baeff;
       --tiktok: #ff406c;
       --youtube: #ff3030;
+      --podcast: #a855f7;
     }
 
     * {
@@ -346,6 +347,12 @@
       top: 30%;
     }
 
+    .podcast {
+      --accent: var(--podcast);
+      right: 1%;
+      top: 1%;
+    }
+
     .orbit-line {
       position: absolute;
       inset: 16%;
@@ -554,7 +561,8 @@
       .letterboxd,
       .twitter,
       .tiktok,
-      .youtube {
+      .youtube,
+      .podcast {
         position: relative;
         inset: auto;
         left: auto;
@@ -634,7 +642,8 @@
       .letterboxd,
       .twitter,
       .tiktok,
-      .youtube {
+      .youtube,
+      .podcast {
         width: 100%;
         min-height: 78px;
         padding: 18px 20px;
@@ -717,12 +726,22 @@
 
           <a
             class="link youtube"
-            href="https://www.youtube.com/@scorpionmovement"
+            href="https://www.youtube.com/@JakubRucinski"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Scorpion Movement on YouTube"
           >
             <span>YouTube</span>
+          </a>
+
+          <a
+            class="link podcast"
+            href="https://www.youtube.com/@scorpionmovement"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Scorpion Movement Podcast on YouTube"
+          >
+            <span>PODCAST</span>
           </a>
 
         </div>
@@ -735,7 +754,7 @@
         <span>Back</span>
       </a>
 
-      <div class="index-mark">Signal / 05 Channels</div>
+      <div class="index-mark">Signal / 06 Channels</div>
     </footer>
 
   </div>
